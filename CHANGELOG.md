@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.131](https://github.com/tf2pickup-org/tf2-gameserver/compare/2.0.130...2.0.131) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** update tf2-competitive version to 4.1.16 ([125cf8b](https://github.com/tf2pickup-org/tf2-gameserver/commit/125cf8b0038acb845568df1ea27f44b3ce96827a))
+
 ## [2.0.130](https://github.com/tf2pickup-org/tf2-gameserver/compare/2.0.129...2.0.130) (2026-12-08)
 
 ### Bug Fixes
